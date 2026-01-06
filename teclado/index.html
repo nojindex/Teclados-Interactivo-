@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keyboard</title>
+    <link rel="stylesheet" href="teclado.css">
+</head>
+<body>
+
+    <!--<p>Pulsa una tecla de tu teclado...</p>
+    <div class="status"></div>-->
+    <!--USAR O NO readonly-->
+
+    <!--tambien se puede usar input pero es mejor textarea-->
+
+
+<textarea type="text" id="input" placeholder="Escribe aquí..." ></textarea>
+
+<!--<textarea name="" id=""></textarea>-->
+
+<div id="keyboard" class="keyboard">
+  <!-- Fila 1 -->
+  <div class="row">
+    <button class="key">|</button>
+    <button class="key">1</button>
+    <button class="key">2</button>
+    <button class="key">3</button>
+    <button class="key">4</button>
+    <button class="key">5</button>
+    <button class="key">6</button>
+    <button class="key">7</button>
+    <button class="key">8</button>
+    <button class="key">9</button>
+    <button class="key">0</button>
+    <button class="key">?</button>
+    <button class="key">¿</button>
+    <button id="backspace" class="special">⌫</button>
+  </div>
+
+  <!-- Fila 2 -->
+  <div class="row">
+    <button class="key">Q</button>
+    <button class="key">W</button>
+    <button class="key">E</button>
+    <button class="key">R</button>
+    <button class="key">T</button>
+    <button class="key">Y</button>
+    <button class="key">U</button>
+    <button class="key">I</button>
+    <button class="key">O</button>
+    <button class="key">P</button>
+    <button class="key">*</button>
+    <button class="all">X</button>
+    <button class="key">Enter</button>
+  </div>
+
+  <!-- Fila 3 -->
+  <div class="row">
+    <!--<button id="Uppercase" class="key">mayus</button>-->
+    <button class="key">A</button>    
+    <button class="key">S</button>
+    <button class="key">D</button>
+    <button class="key">F</button>
+    <button class="key">G</button>
+    <button class="key">H</button>
+    <button class="key">J</button>
+    <button class="key">K</button>
+    <button class="key">L</button>
+    <button class="key">Ñ</button>
+    <button class="key">{</button>
+    <button class="key">}</button>
+    <button id="numLock" class="key">NumLock</button>
+  </div>
+
+  <!-- Fila 4 -->
+  <div class="row">
+    <button id="shift" class="special">Shift</button>
+    <button class="key"><</button>
+    <button class="key">Z</button>
+    <button class="key">X</button>
+    <button class="key">C</button>
+    <button class="key">V</button>
+    <button class="key">B</button>
+    <button class="key">N</button>
+    <button class="key">M</button>
+    <button class="key">.</button>
+    <button class="key">,</button>
+    <button class="key">_</button>
+  </div>
+
+  <!-- Fila 5 -->
+  <div class="row">
+    <button id="space" class="special">␣ Espacio</button>
+  </div>
+</div>
+
+ <footer class="footer">
+        <p>
+           teclado interactivo @ 2025 | Desarrollado con: 
+          <span style="color: #e63946;"></span>html + css + javascript
+        </p>
+        <!--<small>Api base: <code id=""apiBaseLabel">http://localhost:5160/room </code> </small>-->
+  </footer>
+
+<!--<p class="Amount">Cantidad de palabras:<span>0</span></p>-->
+
+<script src="teclado.js"></script>
+    
+</body>
+</html>

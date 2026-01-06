@@ -1,0 +1,134 @@
+  /*  .status {
+    width: 90vw;
+    min-height: 300px;
+    background: #ccc;
+    padding: 0.5rem;
+    border: 1px solid #777;
+    font-size: 1.5rem;
+    overflow-y: scroll;
+
+        & code {
+            font-weight: 800;
+            color: #c11;
+        }
+    }*/
+
+          body {
+  font-family: Arial, sans-serif;
+  background: #000000;
+  color: white;
+  text-align: center;
+}
+
+#input {
+  margin-top: 100px;
+  width: 60%;
+  padding: 20px;
+  /*padding-top: 25px;*/
+  font-size: 25px;
+/*  margin: 10px auto;*/
+  border-radius: 6px;
+  border: none;
+  height: 50px;
+/*  outline: none;*/
+  /*caret-color: black;
+  color: #000000;*/
+ /* outline: none;
+  overflow: hidden;
+  box-sizing: border-box;*/
+  overflow-y: auto; /* scroll vertical si hace falta */
+  resize: none; 
+  outline: none;
+}
+/*
+::placeholder{
+  padding-left: 10px;
+  padding-top: 5px;
+}*/
+
+
+.keyboard {
+  display: inline-block;
+  background: #2d2d2d;
+  padding: 10px;
+  border-radius: 6px;
+  width: 61%;
+  margin-top: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+
+.key, .special {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin: 3px;
+  font-size: 35px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.1s, transform 0.1s;
+}
+
+.key:hover, .special:hover {
+  background: #666;
+}
+
+.key:active, .special:active {
+  /*transform: scale(0.95);*/
+  background: #888;
+}
+
+/*#shift.active {
+  background: #0084ff;
+}*/
+
+.key.active-press , #space.active-press , #backspace.active-press , #shift.active-press{
+  background-color: red;
+  color: white;
+}
+
+.all{
+  background-color: #444;
+  border: none;
+  cursor: pointer;
+  padding: 12px 25px;
+  margin: 3px;
+  font-size: 30px;
+  border-radius: 5px;
+  color: white;
+  transition: background 0.1s , transform 0.1s;
+}
+
+.all:hover{
+  background: #666;
+}
+
+#Uppercase.active {
+    background-color: #ff5722;
+    color: white;
+}
+
+.Amount , .Amount > span{
+  font-size: 25px;
+  margin: 5px;
+  padding: 5px;
+  text-align: center;
+}
+
+#space{
+  width: 500px;
+}
+
+#numLock.active {
+  background: red;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/*activaciopn de numLock para lafuncionalisda de un numero*/
